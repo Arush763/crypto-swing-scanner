@@ -1,81 +1,81 @@
 {
-  "scan_time": "2026-12-13T11:54:53.561917+00:00",
+  "scan_time": "2026-12-14T03:22:00.352439+00:00",
   "assets_scanned": 8,
   "signals_count": 0,
-  "duration_s": 18.87,
+  "duration_s": 16.79,
   "signals": [],
   "leaderboard": [
     {
-      "symbol": "ETH/USD",
-      "score": 36.36,
-      "trend": 15.0,
-      "momentum": 18.44,
-      "liquidity": 18.17,
-      "wall_signal": true,
-      "price": 1474.82
-    },
-    {
-      "symbol": "BTC/USDT",
-      "score": 20.95,
-      "trend": 15.0,
-      "momentum": 15.54,
-      "liquidity": 21.3,
-      "wall_signal": false,
-      "price": 47717.3
-    },
-    {
-      "symbol": "ETH/USDT",
-      "score": 20.5,
-      "trend": 15.0,
-      "momentum": 18.19,
-      "liquidity": 19.29,
-      "wall_signal": false,
-      "price": 1475.32
-    },
-    {
-      "symbol": "BTC/USD",
-      "score": 16.38,
-      "trend": 15.0,
-      "momentum": 15.58,
-      "liquidity": 17.37,
-      "wall_signal": false,
-      "price": 47688.45
-    },
-    {
       "symbol": "XRP/USD",
-      "score": 16.1,
+      "score": 27.16,
       "trend": 0.0,
-      "momentum": 11.23,
-      "liquidity": 29.46,
-      "wall_signal": false,
-      "price": 0.7821
+      "momentum": 16.54,
+      "liquidity": 26.53,
+      "wall_signal": true,
+      "price": 0.7846
     },
     {
       "symbol": "XRP/USDT",
-      "score": 14.75,
-      "trend": 0.0,
-      "momentum": 11.12,
-      "liquidity": 22.62,
+      "score": 22.95,
+      "trend": 15.0,
+      "momentum": 16.49,
+      "liquidity": 20.47,
       "wall_signal": false,
-      "price": 0.78239
+      "price": 0.78519
     },
     {
-      "symbol": "SOL/USDT",
-      "score": 14.2,
-      "trend": 0.0,
-      "momentum": 8.91,
-      "liquidity": 24.39,
+      "symbol": "ETH/USDT",
+      "score": 22.83,
+      "trend": 15.0,
+      "momentum": 24.23,
+      "liquidity": 19.72,
       "wall_signal": false,
-      "price": 57.52
+      "price": 1474.06
+    },
+    {
+      "symbol": "ETH/USD",
+      "score": 22.53,
+      "trend": 15.0,
+      "momentum": 24.08,
+      "liquidity": 18.49,
+      "wall_signal": false,
+      "price": 1472.93
+    },
+    {
+      "symbol": "BTC/USD",
+      "score": 16.45,
+      "trend": 0.0,
+      "momentum": 13.53,
+      "liquidity": 15.47,
+      "wall_signal": false,
+      "price": 47420.11
     },
     {
       "symbol": "SOL/USD",
-      "score": 13.61,
+      "score": 16.22,
       "trend": 0.0,
-      "momentum": 8.91,
-      "liquidity": 22.29,
+      "momentum": 15.93,
+      "liquidity": 20.82,
       "wall_signal": false,
-      "price": 57.5
+      "price": 57.56
+    },
+    {
+      "symbol": "BTC/USDT",
+      "score": 15.68,
+      "trend": 0.0,
+      "momentum": 13.54,
+      "liquidity": 19.83,
+      "wall_signal": false,
+      "price": 47460.8
+    },
+    {
+      "symbol": "SOL/USDT",
+      "score": 15.61,
+      "trend": 0.0,
+      "momentum": 15.84,
+      "liquidity": 23.75,
+      "wall_signal": false,
+      "price": 57.58
     }
   ]
 }
